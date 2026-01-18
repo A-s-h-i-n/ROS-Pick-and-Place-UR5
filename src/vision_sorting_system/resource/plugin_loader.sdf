@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="link_attacher_plugin_loader">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.01 0.01 0.01</size>
+          </box>
+        </geometry>
+        <material>
+            <script>
+                <uri>file://media/materials/scripts/gazebo.material</uri>
+                <name>Gazebo/GreyTransparent</name>
+            </script>
+        </material>
+      </visual>
+    </link>
+    <plugin name="gazebo_ros_link_attacher" filename="libgazebo_ros_link_attacher.so"/>
+  </model>
+</sdf>

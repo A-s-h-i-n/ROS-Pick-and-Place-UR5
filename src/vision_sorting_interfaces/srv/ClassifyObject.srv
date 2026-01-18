@@ -1,0 +1,4 @@
+sensor_msgs/Image image
+---
+string label
+float32 confidence
